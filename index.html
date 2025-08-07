@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Свадебное приглашение</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://i.ibb.co/nNrs0V0C/image.png" type="image/png" />
+  <link rel="apple-touch-icon" href="https://i.ibb.co/nNrs0V0C/image.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="С Днём Рождения!" />
+  <meta property="og:description" content="Открытка с поздравлением – открой и удивись!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://artemkuripko.github.io/test-Svadba-noumber123764/" />
+  <meta property="og:image" content="https://i.ibb.co/nNrs0V0C/image.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f8f5f3;
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+
+    header {
+      text-align: center;
+      background-color: #fff0f6;
+      padding: 32px 16px;
+      margin-bottom: 32px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 192, 203, 0.3);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: #d14b8f;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+    }
+
+    .block {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease-out;
+    }
+
+    .block.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+.block img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  align-self: center;
+}
+
+    .text {
+      font-size: 16px;
+      color: #333;
+      text-align: left;
+    }
+
+    .text strong {
+      color: #d14b8f;
+      font-weight: 600;
+    }
+
+    .info-box {
+      margin: 0 auto 32px;
+      padding: 16px 20px;
+      border: 2px dashed #d14b8f;
+      border-radius: 8px;
+      font-size: 16px;
+      background-color: #fff0f6;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(209, 75, 143, 0.1);
+    }
+
+    .button {
+      display: block;
+      margin: 0 auto 32px;
+      padding: 14px 28px;
+      background: linear-gradient(135deg, #d14b8f, #f69ac5);
+      color: #fff;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(209, 75, 143, 0.4);
+      transition: all 0.3s ease;
+      width: max-content;
+    }
+
+    .button:hover {
+      background: linear-gradient(135deg, #f69ac5, #d14b8f);
+      transform: scale(1.05);
+    }
+
+    .countdown {
+      text-align: center;
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 768px) {
+  .block {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .block:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  .block img, .text {
+    width: 48%;
+  }
+
+  .block img {
+    align-self: flex-start;
+  }
+
+  .text {
+    text-align: left;
+  }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Приглашаем вас разделить с нами особенный день</h1>
+    </header>
+
+    <section class="block">
+      <img src="https://img.freepik.com/premium-photo/wedding-session-cappadocia-turkey-with-hot-air-balloons_152625-2431.jpg?semt=ais_hybrid" alt="Пара на свадьбе" />
+      <div class="text">
+        <p>Дорогие гости! Мы с огромной радостью приглашаем вас на наш самый важный день — день, когда мы станем семьёй. Нам будет невероятно приятно видеть вас рядом в этот волшебный момент.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <img src="https://avatars.mds.yandex.net/i?id=b69f5c954986e80cbb16bedc802ea5f9_l-5452187-images-thumbs&n=13" alt="Обручальные кольца" />
+      <div class="text">
+        <p>Свадебная церемония состоится в уютной атмосфере, наполненной счастьем, теплом и любовью. Мы будем благодарны, если вы разделите с нами этот день и сделаете его ещё ярче своим присутствием.</p>
+      </div>
+    </section>
+
+<div class="info-box">
+  <p><strong>Дата:</strong> 5 августа 2029 года</p>
+  <p><strong>Время:</strong> 14:00</p>
+  <p><strong>Место:</strong> г. Москва, Малый Харитоньевский пер., 10, стр. 1 (Дворец бракосочетания № 1)</p>
+</div>
+
+    <div class="countdown" id="countdown"></div>
+
+    <a class="button" href="https://yandex.ru/maps/org/dvorets_brakosochetaniya_1/1241193732/?display-text=Центральный%20загс%20москвы&ll=37.644818%2C55.765974&mode=search&sll=37.589805%2C55.757592&sspn=0.014015%2C0.004629&text=Центральный%20загс%20москвы&z=14" target="_blank">Посмотреть на карте</a>
+  </div>
+
+  <script>
+    // Анимация блоков
+    const blocks = document.querySelectorAll('.block');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    blocks.forEach(block => observer.observe(block));
+
+    // Обратный отсчёт
+    const weddingDate = new Date('2029-08-05T14:00:00+07:00');
+    const countdownEl = document.getElementById('countdown');
+
+    function updateCountdown() {
+      const now = new Date();
+      const diff = weddingDate - now;
+
+      if (diff <= 0) {
+        countdownEl.innerText = 'Свадьба уже началась!';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      countdownEl.innerText = `До свадьбы осталось: ${days}д ${hours}ч ${minutes}м ${seconds}с`;
+    }
+
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+  </script>
+</body>
+</html>
